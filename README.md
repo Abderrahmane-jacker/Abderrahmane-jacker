@@ -7,43 +7,13 @@
 
 ## ⚡️ Where to find me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abderrahmane-saouf-945119331)[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/jkrabdo31)[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saouf.abderrahmane.sec@gmail.com) 
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/abderrahmane-saouf-945119331)
+[![X](https://skillicons.dev/icons?i=twitter)](https://x.com/jkrabdo31)
+[![email](https://skillicons.dev/icons?i=gmail)](mailto:saouf.abderrahmane.sec@gmail.com) 
 
 # 💻 Tech Stack:
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=java" height="70" alt="java logo"  />
-  <img src="https://skillicons.dev/icons?i=c" height="70" alt="c logo"  />
-  <img src="https://skillicons.dev/icons?i=html" height="70" alt="html5 logo"  />
-  <img src="https://skillicons.dev/icons?i=js" height="70" alt="javascript logo"  />
-  <img src="https://skillicons.dev/icons?i=css" height="70" alt="css3 logo"  />
-  <img src="https://skillicons.dev/icons?i=php" height="70" alt="php logo"  />
-  <img src="https://skillicons.dev/icons?i=mysql" height="70" alt="mysql logo"  />
-  <img src="https://skillicons.dev/icons?i=docker" height="70" alt="docker logo"  />
-  <img src="https://skillicons.dev/icons?i=python" height="70" alt="python logo"  />
-  <img src="https://skillicons.dev/icons?i=flask" height="70" alt="flask logo"  />
-  <img src="https://skillicons.dev/icons?i=powershell" height="70" alt="powershell logo"  />
-  <img src="https://skillicons.dev/icons?i=bash" height="70" alt="bash logo"  />
-  <img src="https://skillicons.dev/icons?i=figma" height="70" alt="figma logo"  />
-  <img src="https://skillicons.dev/icons?i=git" height="70" alt="git logo"  />
-  <img src="https://skillicons.dev/icons?i=github" height="70" alt="github logo"  />
-  <img src="https://skillicons.dev/icons?i=windows" height="70" alt="windows logo"  />
-  <img src="https://skillicons.dev/icons?i=ubuntu" height="70" alt="ubuntu logo"  />
-  <img src="https://skillicons.dev/icons?i=kali" height="70" alt="kali logo"  />
-  <img src="https://skillicons.dev/icons?i=arch" height="70" alt="arch logo"  />
-  <img src="https://skillicons.dev/icons?i=vscode" height="70" alt="vscode logo"  />
-  <img src="https://skillicons.dev/icons?i=neovim" height="70" alt="vim logo"  />
-  <img src="https://skillicons.dev/icons?i=wordpress" height="70" alt="wordpress logo"  />
-  <img src="https://skillicons.dev/icons?i=sublime" height="70" alt="sublime logo"  />
-  <img src="https://skillicons.dev/icons?i=laravel" height="70" alt="laravel logo"  />
-  <img src="https://skillicons.dev/icons?i=linux" height="70" alt="linux logo"  />
-  <img src="https://skillicons.dev/icons?i=react" height="70" alt="React logo"  />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="70" alt="Bootstrap logo"  />
-  <img src="https://skillicons.dev/icons?i=ai" height="70" alt="Ai logo"  />
-  <img src="https://skillicons.dev/icons?i=jquery" height="70" alt="JQuery logo"  />
-  <img src="https://skillicons.dev/icons?i=md" height="70" alt="Md logo"  />
-  <img src="https://skillicons.dev/icons?i=matlab" height="70" alt="Matlab logo"  />
-  <img src="https://skillicons.dev/icons?i=obsidian" height="70" alt="Obsidian logo"  />
-</div>
+[![My Skills](https://skillicons.dev/icons?i=java,js,aws,arch,azure,bash,c,css,cassandra,cloudflare,docker,discord,flask,go,gcp,git,github,gitlab,githubactions,grafana,ai,jenkins,kali,kubernetes,laravel,linux,md,mongo,mysql,neovim,next,nginx,nodejs,npm,obsidian,php,notion,postgresql,powershell,prometheus,python,react,terraform,widnows,)](https://skillicons.dev)
+
 
 ###
 
